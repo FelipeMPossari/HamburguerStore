@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="633.0" prefWidth="984.0" styleClass="anchor-pane" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetohamburgueria.TelaCarrinhoController">
+   <children>
+      <TableView fx:id="tableCarrinho" layoutX="58.0" layoutY="49.0" onMouseClicked="#acaoClicarColuna" prefHeight="462.0" prefWidth="532.0">
+        <columns>
+          <TableColumn fx:id="nomeProduto" prefWidth="75.0" text="Nome" />
+          <TableColumn fx:id="descricaoProduto" prefWidth="164.0" text="Descrição" />
+            <TableColumn fx:id="precoProduto" prefWidth="67.0" text="Preço" />
+            <TableColumn fx:id="quantidadeProduto" prefWidth="127.0" text="Quantidade" />
+            <TableColumn fx:id="tipoProduto" prefWidth="98.0" text="Tipo" />
+        </columns>
+      </TableView>
+      <Button fx:id="btnVoltar" layoutX="80.0" layoutY="552.0" mnemonicParsing="false" onAction="#acaoBotaoVoltar" text="Voltar">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnRemover" layoutX="219.0" layoutY="552.0" mnemonicParsing="false" onAction="#acaoBotaoRemover" text="Remover">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnConfirmarPedido" layoutX="382.0" layoutY="552.0" mnemonicParsing="false" onAction="#acaoBotaoConfirmarPedido" text="Confirmar Pedido">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txtNome" editable="false" layoutX="743.0" layoutY="45.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="658.0" layoutY="46.0" text="Nome:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPreco" editable="false" layoutX="743.0" layoutY="96.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtTipo" editable="false" layoutX="744.0" layoutY="138.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtQuantidade" editable="false" layoutX="744.0" layoutY="185.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <TextArea fx:id="txtDescricao" editable="false" layoutX="745.0" layoutY="228.0" prefHeight="121.0" prefWidth="200.0" wrapText="true" />
+      <Label layoutX="660.0" layoutY="96.0" text="Preço:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="666.0" layoutY="138.0" text="Tipo:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="622.0" layoutY="185.0" text="Quantidade:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="632.0" layoutY="228.0" text="Descrição:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelErro" layoutX="219.0" layoutY="519.0" textFill="RED">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtComentario" layoutX="737.0" layoutY="434.0" prefHeight="121.0" prefWidth="200.0" wrapText="true" />
+      <Label layoutX="611.0" layoutY="434.0" text="Comentario:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnAtualizar" layoutX="293.0" layoutY="14.0" mnemonicParsing="false" onAction="#acaoBotaoAtualizar" text="Atualizar" />
+      <Label layoutX="653.0" layoutY="374.0" text="Total:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTotal" editable="false" layoutX="745.0" layoutY="374.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>

@@ -1,0 +1,63 @@
+.label{
+    -fx-font-family: "Arial";
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button{
+    -fx-background-radius: 10px;
+    -fx-background-color:#eceaea;
+    -fx-border-color: black;
+    -fx-border-width: 3px;
+    -fx-border-radius: 10px;
+}
+
+.text-field{
+    -fx-background-radius: 20;
+    -fx-background-color: #eceaea;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+    -fx-border-radius: 20px;
+}
+
+.text-area{
+    -fx-background-radius: 20;
+    -fx-background-color: #eceaea;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+}
+.anchor-pane {
+    -fx-background-image: url("hamburguer.png");
+
+}
+
+.combo-box{
+    -fx-background-radius: 10;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+    -fx-border-radius: 10px;
+    -fx-background-color: #eceaea;
+    -fx-text-fill: black;
+}
+
+.table-view{
+    -fx-background-color: #b9b5b5;
+    -fx-text-background-color: black;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-border-color: black;
+    -fx-border-width: 3px;
+}
+
+.table-column {
+    -fx-background-color: #959090;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+/**
+ * Classe controladora da tela imtermediária de produtos
+ * da visão administrador. Mostra os botões das telas seguintes.
+ *
+ * @author Felipe
+ */

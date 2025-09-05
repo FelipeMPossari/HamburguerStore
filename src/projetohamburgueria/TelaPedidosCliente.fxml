@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="625.0" prefWidth="1000.0" styleClass="anchor-pane" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetohamburgueria.TelaPedidosClienteController">
+   <children>
+      <Button fx:id="btnVoltar" layoutX="30.0" layoutY="527.0" mnemonicParsing="false" onAction="#acaoBotaoVoltar" text="Voltar">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <TableView fx:id="tablePedidos" layoutX="30.0" layoutY="104.0" onMouseClicked="#acaoClicarColunaPedido" prefHeight="378.0" prefWidth="423.0">
+        <columns>
+          <TableColumn fx:id="idPedido" prefWidth="41.0" text="ID" />
+          <TableColumn fx:id="precoPedido" prefWidth="59.0" text="Preço" />
+            <TableColumn fx:id="dataPedido" prefWidth="89.0" text="Data" />
+            <TableColumn fx:id="comentarioPedido" prefWidth="87.0" text="Comentário" />
+            <TableColumn fx:id="estadoPedido" prefWidth="70.0" text="Estado" />
+            <TableColumn fx:id="avaliacaoPedido" prefWidth="76.0" text="Avaliação" />
+        </columns>
+      </TableView>
+      <TableView fx:id="tableProdutos" layoutX="493.0" layoutY="104.0" onMouseClicked="#acaoClicarColunaProduto" prefHeight="200.0" prefWidth="431.0">
+        <columns>
+          <TableColumn fx:id="nomeProduto" prefWidth="43.0" text="Nome" />
+          <TableColumn fx:id="precoProduto" prefWidth="82.0" text="Preço" />
+            <TableColumn fx:id="quantidadeProduto" prefWidth="70.0" text="Quantidade" />
+            <TableColumn fx:id="descricaoProduto" prefWidth="163.0" text="Descrição" />
+            <TableColumn fx:id="tipoProduto" prefWidth="72.0" text="Tipo" />
+        </columns>
+      </TableView>
+      <TextField fx:id="txtNome" editable="false" layoutX="559.0" layoutY="345.0" />
+      <TextField fx:id="txtPreco" editable="false" layoutX="782.0" layoutY="345.0" />
+      <TextField fx:id="txtQuantidade" editable="false" layoutX="559.0" layoutY="386.0" />
+      <TextField fx:id="txtTipo" editable="false" layoutX="782.0" layoutY="386.0" />
+      <Label layoutX="484.0" layoutY="344.0" text="Nome:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="717.0" layoutY="349.0" text="Preço:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="458.0" layoutY="391.0" text="Quantidade:">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="722.0" layoutY="390.0" text="Tipo:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="462.0" layoutY="430.0" text="Descrição:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtDescricao" editable="false" layoutX="557.0" layoutY="430.0" prefHeight="54.0" prefWidth="378.0" wrapText="true" />
+      <Button fx:id="btnAtivos" layoutX="114.0" layoutY="66.0" mnemonicParsing="false" onAction="#acaoBotaoAtivos" text="Ativos" />
+      <Button fx:id="btnEmAndamento" layoutX="177.0" layoutY="66.0" mnemonicParsing="false" onAction="#acaoBotaoEmAndamento" prefHeight="31.0" prefWidth="107.0" text="Em andamento" />
+      <Button fx:id="btnFinalizados" layoutX="289.0" layoutY="66.0" mnemonicParsing="false" onAction="#acaoBotaoFinalizados" text="Finalizados" />
+      <Label layoutX="447.0" layoutY="515.0" text="Comentário:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtComentario" editable="false" layoutX="559.0" layoutY="510.0" prefHeight="54.0" prefWidth="378.0" wrapText="true" />
+      <Button fx:id="btnAvaliar" layoutX="128.0" layoutY="527.0" mnemonicParsing="false" onAction="#acaoBotaoAvaliar" text="Avaliar">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <ComboBox fx:id="boxAvaliacao" layoutX="353.0" layoutY="525.0" prefHeight="25.0" prefWidth="86.0" visible="false" />
+      <Label fx:id="labelErro" layoutX="94.0" layoutY="489.0" textFill="RED">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnConfirmar" layoutX="232.0" layoutY="527.0" mnemonicParsing="false" onAction="#acaoBotaoConfirmar" text="Confirmar" visible="false">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="585.0" prefWidth="977.0" styleClass="anchor-pane" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetohamburgueria.TelaProdutosClienteController">
+   <children>
+      <TableView fx:id="tableProdutos" layoutX="63.0" layoutY="89.0" onMouseClicked="#acaoClicarColuna" prefHeight="397.0" prefWidth="474.0">
+        <columns>
+          <TableColumn fx:id="nomeProduto" prefWidth="100.0" text="Nome" />
+          <TableColumn fx:id="precoProduto" prefWidth="86.0" text="Preço" />
+            <TableColumn fx:id="descricaoProduto" prefWidth="183.0" text="Descrição" />
+            <TableColumn fx:id="tipoProduto" prefWidth="97.0" text="Tipo" />
+        </columns>
+      </TableView>
+      <TextArea fx:id="txtDescricao" editable="false" layoutX="689.0" layoutY="295.0" prefHeight="105.0" prefWidth="200.0" wrapText="true" />
+      <TextField fx:id="txtNome" editable="false" layoutX="695.0" layoutY="93.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="618.0" layoutY="94.0" text="Nome:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPreco" editable="false" layoutX="695.0" layoutY="148.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="618.0" layoutY="149.0" text="Preço:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTipo" editable="false" layoutX="695.0" layoutY="199.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="618.0" layoutY="200.0" text="Tipo:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="582.0" layoutY="293.0" text="Descrição:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnAdicionarCarrinho" layoutX="672.0" layoutY="438.0" mnemonicParsing="false" onAction="#acaoBotaoAdicionarCarrinho" text="Adicionar ao carrinho">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txtQuantidade" layoutX="695.0" layoutY="249.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="564.0" layoutY="250.0" text="Quantidade:">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnVoltar" layoutX="262.0" layoutY="512.0" mnemonicParsing="false" onAction="#acaoBotaoVoltar" text="Voltar">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txtId" disable="true" layoutX="696.0" layoutY="48.0" visible="false">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Label fx:id="labelErro" layoutX="723.0" layoutY="409.0" textFill="RED">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnAtualizar" layoutX="270.0" layoutY="36.0" mnemonicParsing="false" onAction="#acaoBotaoAtualizar" text="Atualizar" />
+   </children>
+</AnchorPane>
